@@ -1,0 +1,76 @@
+<title>A Semester Abroad</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+
+<body>
+    <header>
+<nav class="navbar" aria-label="Main navigation">
+    <div class="navbar-brand">
+        <a class="navbar-item" href="index.html">
+            A Semester Abroad
+        </a>
+
+        <button class="navbar-burger" aria-label="Menu"
+            aria-expanded="false" aria-controls="nav-menu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </div>
+
+    <div class="navbar-menu" id="nav-menu">
+        <div class="navbar-end">
+            <a class="navbar-item" href="index.html">Home</a>
+            <a class="navbar-item" href="cities.html">Cities</a>
+        </div>
+    </div>
+</nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+<h1>A Semester Abroad in Manchester</h1>
+<p>My Spring 2025 Journey</p>
+
+<a href="cities.html" class="primary-button">Explore Cities</a>
+        </section>
+
+        <section class="experience">
+<h2>My Experience</h2>
+
+<img src="images/University_of_Manchester.jpg"
+    alt="University of Manchester campus">
+
+<p>
+    I had the pleasure to study abroad at the University
+    of Manchester. I had a great time exploring new cities
+    and getting to take in new cultures.
+</p>
+        </section>
+    </main>
+
+    <footer>
+<p>A Semester Abroad</p>
+<p>&copy; 2026 Christopher Mendez</p>
+    </footer>
+
+    <script>
+    const burger = document.querySelector('.navbar-burger');
+    const menu = document.querySelector('.navbar-menu');
+
+    burger.addEventListener('click', function() {
+        burger.classList.toggle('is-active');
+        menu.classList.toggle('is-active');
+
+        burger.setAttribute('aria-expanded',
+            menu.classList.contains('is-active'));
+    });
+</script>
+
+</body>

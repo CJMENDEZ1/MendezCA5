@@ -1,0 +1,99 @@
+<title>Rome | A Semester Abroad</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+
+<body>
+    <header>
+<nav class="navbar" aria-label="Main navigation">
+    <div class="navbar-brand">
+        <a class="navbar-item" href="index.html">
+            A Semester Abroad
+        </a>
+
+        <button class="navbar-burger" aria-label="Menu"
+            aria-expanded="false" aria-controls="nav-menu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </div>
+
+    <div class="navbar-menu" id="nav-menu">
+        <div class="navbar-end">
+            <a class="navbar-item" href="index.html">Home</a>
+            <a class="navbar-item" href="cities.html">Cities</a>
+        </div>
+    </div>
+</nav>
+    </header>
+
+    <main>
+    <main>
+    <section class="city-intro">
+        <a href="cities.html" class="secondary-button">
+            ← Back to Cities
+        </a>
+
+        <h1 class="page-heading">Rome</h1>
+
+        <img src="images/Colesseum.jpg" alt="Colosseum in Rome">
+
+        <p>My favorite city that I got to visit was Rome.
+            Seeing the Colosseum felt like being in a
+            completely different time.</p>
+    </section>
+
+    <section class="highlights-grid">
+
+        <article class="highlight">
+            <h2>Trevi Fountain</h2>
+
+            <img src="images/Trevi.jpg" alt="Trevi Fountain">
+
+            <p>I really enjoyed seeing the Trevi Fountain.
+                I went twice, however the second time the
+                water was turned off. The first time had
+                the water on, and I highly recommend
+                getting a late-night gelato and seeing
+                the fountain.</p>
+        </article>
+
+        <article class="highlight">
+            <h2>Pantheon</h2>
+
+            <img src="images/Pantenon.jpg" alt="Pantheon in Rome">
+
+            <p>Another view that really surprised me was
+                the Pantheon. It stands out in the city
+                and had lots of good restaurants nearby.</p>
+        </article>
+
+    </section>
+</main>
+    </main>
+
+    <footer>
+<p>A Semester Abroad</p>
+<p>&copy; 2026 Christopher Mendez</p>
+    </footer>
+
+    <script>
+    const burger = document.querySelector('.navbar-burger');
+    const menu = document.querySelector('.navbar-menu');
+
+    burger.addEventListener('click', function() {
+        burger.classList.toggle('is-active');
+        menu.classList.toggle('is-active');
+
+        burger.setAttribute('aria-expanded',
+            menu.classList.contains('is-active'));
+    });
+</script>
+
+</body>

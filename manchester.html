@@ -1,0 +1,99 @@
+<title>Manchester | A Semester Abroad</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+
+<body>
+    <header>
+<nav class="navbar" aria-label="Main navigation">
+    <div class="navbar-brand">
+        <a class="navbar-item" href="index.html">
+            A Semester Abroad
+        </a>
+
+        <button class="navbar-burger" aria-label="Menu"
+            aria-expanded="false" aria-controls="nav-menu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </div>
+
+    <div class="navbar-menu" id="nav-menu">
+        <div class="navbar-end">
+            <a class="navbar-item" href="index.html">Home</a>
+            <a class="navbar-item" href="cities.html">Cities</a>
+        </div>
+    </div>
+</nav>
+    </header>
+
+    <main>
+    <section class="city-intro">
+        <a href="cities.html" class="secondary-button">
+            ← Back to Cities
+        </a>
+
+        <h1 class="page-heading">Manchester</h1>
+
+        <img src="images/Manny.jpg" alt="Manchester city centre">
+
+        <p>Manchester was my home during my semester
+            abroad in Spring 2025.</p>
+    </section>
+</section>
+
+<section class="highlights-grid">
+
+    <article class="highlight">
+        <h2>University of Manchester</h2>
+
+        <img src="images/UOM.jpeg"
+            alt="University of Manchester campus">
+
+        <p>The University of Manchester provided many
+            opportunities to meet other international
+            students that made the acclimation process
+            much easier.</p>
+    </article>
+
+    <article class="highlight">
+        <h2>Favorite Spots</h2>
+
+        <img src="images/Etihad.jpg"
+            alt="Etihad Stadium">
+
+        <p>Watching Manchester City play at the Etihad
+            was a lot of fun. There were good pubs such
+            as Turning Tap and Big Hands. My favorite
+            restaurants included MyLahore Restaurant
+            and Waku Waku.</p>
+    </article>
+
+</section>
+    </main>
+
+    <footer>
+<p>A Semester Abroad</p>
+<p>&copy; 2026 Christopher Mendez</p>
+    </footer>
+
+    <script>
+    const burger = document.querySelector('.navbar-burger');
+    const menu = document.querySelector('.navbar-menu');
+
+    burger.addEventListener('click', function() {
+        burger.classList.toggle('is-active');
+        menu.classList.toggle('is-active');
+
+        burger.setAttribute('aria-expanded',
+            menu.classList.contains('is-active'));
+    });
+</script>
+
+</body>
